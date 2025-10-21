@@ -1,0 +1,7 @@
+C:\Users\pc\source\repos\Sushibar.SOAP\bin\Sushibar.SOAP.dll.config
+C:\Users\pc\source\repos\Sushibar.SOAP\bin\Sushibar.SOAP.dll
+C:\Users\pc\source\repos\Sushibar.SOAP\bin\Sushibar.SOAP.pdb
+C:\Users\pc\source\repos\Sushibar.SOAP\obj\Debug\Sushibar.SOAP.csproj.AssemblyReference.cache
+C:\Users\pc\source\repos\Sushibar.SOAP\obj\Debug\Sushibar.SOAP.csproj.CoreCompileInputs.cache
+C:\Users\pc\source\repos\Sushibar.SOAP\obj\Debug\Sushibar.SOAP.dll
+C:\Users\pc\source\repos\Sushibar.SOAP\obj\Debug\Sushibar.SOAP.pdb
